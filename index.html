@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <script defer>
+    function irASeccion() {
+        const seccion = document.getElementById(document.getElementById('menu').value);
+        if (seccion) {
+            seccion.scrollIntoView({ behavior: "smooth" });
+        }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #1f1f1f !important;
+      color: white !important;
+    }
+
+    .card {
+      background-color: #2a2a2a;
+      color: white;
+      border: none;
+    }
+
+    .card img {
+      border-bottom: 1px solid #444;
+    }
+
+    .bg-body-tertiary {
+      background-color: #1f1f1f !important;
+    }
+  </style>
+</head>
+
+    <header class="py-5 bg-dark text-light text-center">
+  <h1 class="display-5 fw-bold">Nuestro Menú</h1>
+  <p class="lead">Explora nuestras carnes, picadas y bebidas</p>
+
+    
+   <div class="container mt-4" style="max-width: 400px;">
+    <select id="menu" class="form-select form-select-lg" onchange="irASeccion()">
+      <option value="">Seleccione sección</option>
+      <option value="Carnes">Carnes</option>
+      <option value="Picadas">Picadas</option>
+      <option value="Bebidas">Bebidas</option>
+      <option value="Domicilios">Domicilios</option>
+    </select>
+  </div>
+</head> 
+<body>
+  
+<main class="container">
+<div class="bg-body-tertiary p-5 rounded">
+  
+</div>
+</main>
+<div class="album py-5 bg-body-tertiary" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container">
+
+    <h1 id="Carnes" class="text-center mb-5 fw-bold">Carnes</h1>
+
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+      <!-- CARD TEMPLATE -->
+      <!-- Puedes duplicar estas col para añadir más productos -->
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Panceta.png" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Panceta</h5>
+            <p class="fw-bold text-success">$25.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Costilla.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Costilla de cerdo</h5>
+            <p class="fw-bold text-success">$25.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Costillahumada.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Costilla ahumada</h5>
+            <p class="fw-bold text-success">$25.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Carnederes.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Carne de res</h5>
+            <p class="fw-bold text-success">$25.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Carnedecerdo.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Carne de cerdo</h5>
+            <p class="fw-bold text-success">$20.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Carne mixta.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Carne mixta (res y cerdo)</h5>
+            <p class="fw-bold text-success">$20.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Pollo.png" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Pollo asado (1/4)</h5>
+            <p class="fw-bold text-success">$14.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Chorizo.png" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Chorizo de cerdo</h5>
+            <p class="fw-bold text-success">$6.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Pinchos.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Pincho de carne</h5>
+            <p class="fw-bold text-success">$12.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Longaniza.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Longaniza</h5>
+            <p class="fw-bold text-success">$12.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="CostillaBBQ.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Costilla de cerdo BBQ</h5>
+            <p class="fw-bold text-success">$27.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="CostillahumadaBBQ.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Costilla ahumada BBQ</h5>
+            <p class="fw-bold text-success">$27.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+
+<hr>
+<main class="container">
+  <div class="bg-body-tertiary p-5 rounded text-center mb-4">
+    <h1 id="Picadas" class="fw-bold">Picadas con todo</h1>
+    <p>(Panceta de cerdo, Costilla ahumada, Carne de cerdo, Carne de res, Pollo y Chorizo)</p>
+  </div>
+</main>
+
+<div class="album py-5 bg-body-tertiary" data-aos="fade-up" data-aos-duration="3000">
+  <div class="container">
+
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+      <!-- CARD -->
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="piacada de 20.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Personal</h5>
+            <p class="fw-bold text-success">$20.000</p>
+            <pclass="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="piacada de 40.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Para 2 personas</h5>
+            <p class="fw-bold text-success">$40.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="picada de 50.jpg" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Para 3 personas</h5>
+            <p class="fw-bold text-success">$50.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Piacada de 70.png" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Para 4 personas</h5>
+            <p class="fw-bold text-success">$70.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card shadow-sm h-100">
+          <img src="Picadade80.png" class="card-img-top" style="height:260px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Para 5 personas</h5>
+            <p class="fw-bold text-success">$80.000</p>
+            <p class="fw-bold">Porciones: Papa, Yuca, Tomate, Limón</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+  <hr>
+  <main class="container">
+  <div class="bg-body-tertiary p-5 rounded mb-4">
+    <h1 id="Bebidas" class="text-center">Bebidas</h1>
+  </div>
+</main>
+
+<div class="album py-4 bg-body-tertiary" data-aos="fade-up" data-aos-duration="2000">
+  <div class="container">
+
+    <!-- GRID DE PRODUCTOS -->
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+      <!-- Gaseosa Personal -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="gaseosa de vidrio.jpg" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Gaseosa Personal</h5>
+            <h6> (Son de vidrio)</h6>
+            <p class="fw-bold">(Coca Cola, Quatro, Premio, Sprite)</p>
+            <p class="fw-bold text-success">$3.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gaseosa 1L -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Gaseosas 1L.jpg" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Gaseosa 1L</h5>
+            <p class="fw-bold">(Coca Cola, Quatro)</p>
+            <p class="fw-bold text-success">$4.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gaseosa 1.5L -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="cocacola1.5.jpg" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Gaseosa 1.5L</h5>
+            <h6 class="fw-bold">(Coca-Cola, Quatro, Sprite, Premio)</h6>
+            <p class="fw-bold text-success">$8.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Agua Natural -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Agua natural.jpg" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Agua Natural</h5>
+            <p class="fw-bold text-success">$3.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Agua H2O -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="h2oh.jpg" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Agua H2O</h5>
+            <p class="fw-bold text-success">$4.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soda -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Soda.webp" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Soda</h5>
+            <p class="fw-bold text-success">$3.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cervezas -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Cervezas.jpg" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Cervezas</h5>
+            <p class="text-muted small">(Club Colombia, Aguila Light, Poker, Corona)</p>
+            <p class="fw-bold text-success">$4.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Jugo Del Valle Personal -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Jugo del valle personal.webp" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jugo Del Valle Personal</h5>
+            <p class="fw-bold text-success">$4.000</p>
+          </div>
+        </div>
+      </div>
+       <!-- Jugo Del Valle Pequeño -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Jugo de valle pequeño.webp" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jugo Del Valle Pequeño</h5>
+            <p class="fw-bold text-success">$3.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Micheladas -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="michelada.jpg" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Micheladas</h5>
+            <p class="fw-bold text-success">$7.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Jugos Naturales con Agua -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Jugo natural.jpg" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jugos Naturales con Agua</h5>
+            <p class="fw-bold text-success">$6.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Jugos Naturales con Leche -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Jugo natutal en leche.jpg" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jugos Naturales con Leche</h5>
+            <p class="fw-bold text-success">$8.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Limonada -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="vaso de limonada.jpg" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Vaso de Limonada</h5>
+            <p class="fw-bold text-success">$6.000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Jarra de Limonada -->
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="Jarra de limonada.jpg" class="card-img-top" style="height:230px; object-fit:cover;" alt="">
+          <div class="card-body text-center">
+            <h5 class="fw-bold">Jarra de Limonada</h5>
+            <p class="fw-bold text-success">$12.000</p>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- row end -->
+
+  </div>
+</div>
+<footer class="bg-dark text-light py-4 mt-5">
+  <div class="container">
+
+    <div class="row">
+
+      <!-- Información de Domicilios -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold" id="Domicilios">Domicilios</h5>
+        <p class="mb-1">📞 Teléfono: <span class="fw-bold">318 2014325</span></p>
+        <p class="mb-1">⏱️ Horario: 5:00 PM a 2:00 AM</p>
+      </div>
+
+      <!-- Redes Sociales -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">Síguenos</h5>
+        <p class="mb-2">Conéctate con nosotros</p>
+
+        <a href="https://www.facebook.com/share/g/1Fxv5WjzKY/" class="text-light me-3 fs-4">
+          <i class="bi bi-facebook"></i>
+        </a>
+        <a href="https://www.instagram.com/el_barril_de_macuase" class="text-light me-3 fs-4">
+          <i class="bi bi-instagram"></i>
+        </a>
+      </div>
+
+      <!-- Dirección -->
+      <div class="col-md-4 mb-3">
+        <h5 class="fw-bold">Ubicación</h5>
+        <p class="mb-1">📍 Cancha San Judas</p>
+        <p class="mb-0">🌮 Delicias al carbón para toda la familia</p>
+      </div>
+
+    </div>
+
+    <hr class="border-light">
+
+    <p class="text-center mb-0 small">
+      © 2025 Barril de macuase Todos los derechos reservados.
+    </p>
+
+  </div>
+</footer>
+
+       
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+      
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+
+</html>
